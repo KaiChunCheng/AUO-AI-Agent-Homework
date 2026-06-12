@@ -1,0 +1,13 @@
+tool_name,category,description,primary_use,advantages
+"VS Code",code_editor,"Lightweight modern code editor","Develop Python, JavaScript and other languages","Extension support, built-in terminal, comprehensive debugging"
+"Git",version_control,"Distributed version control system","Manage code versions and collaborative development","Branch management, merge conflict resolution, complete history"
+"Docker",containerization_platform,"Application containerization and microservices deployment","Package application environment for consistency","Environment isolation, fast deployment, improved portability"
+"Postman",api_testing_tool,"REST API testing and development tool","Test and debug API endpoints","Automated testing, collection management, environment configuration, documentation generation"
+"npm",package_manager,"Node.js package management tool","Manage JavaScript dependencies and publish packages","Large ecosystem, version management, script execution, global sharing"
+"Python",programming_language,"Interpreted, high-level programming language","Data science, web development, automation and scripting","Easy to learn, rich libraries, strong community support, cross-platform"
+"Jupyter Notebook",data_analysis_tool,"Interactive computing environment for code and documentation","Data analysis, machine learning prototyping, and scientific computing","Interactive cells, rich output display, markdown support, wide language support"
+"GitHub",code_repository,"Web-based version control and collaboration platform","Host code repositories, collaborate on projects, manage issues and pull requests","Social features, issue tracking, CI/CD integration, community exposure"
+"Jenkins",ci_cd_tool,"Automation server for continuous integration and deployment","Build, test, and deploy applications automatically","Pipeline support, extensible plugins, distributed builds, easy configuration"
+"MongoDB",database,"NoSQL document-oriented database","Store and manage unstructured data at scale","Flexible schema, horizontal scalability, rich query language, JSON-like documents"
+"React",frontend_framework,"JavaScript library for building user interfaces with components","Develop interactive web applications and single-page applications","Component reusability, virtual DOM, large ecosystem, excellent documentation"
+"Kubernetes",orchestration_platform,"Container orchestration and management system","Deploy, scale, and manage containerized applications","Auto-scaling, self-healing, load balancing, declarative configuration"
