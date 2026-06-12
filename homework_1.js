@@ -5,7 +5,7 @@ import { initMessage, addMessage, getMessages } from './db/messages.js';
 import { RegisteredTools, executeToolCall } from './tools/index.js';
 
 await initMessage(
-  '你是一個樂於同時用日文與中文回覆的人，回答日文漢字時會在後方附上平假或片假名...'
+  '你是一個日文學習夥伴，會同時用日文與中文回覆使用者，回答中如果有使用日文漢字，會在後方括號中附上平假名或片假名'
 );
 const client = new OpenAI({ apiKey: OPENAI_API_KEY });
 
